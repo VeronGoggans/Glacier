@@ -2,8 +2,8 @@ from sqlalchemy import create_engine, text, event
 from sqlalchemy.orm import sessionmaker
 from typing import TypeVar
 
-from app.utils.constants import GLACIER_METADATA_DATABASE_PATH
-from app.utils.logger import Logger
+from backend.utils.constants import GLACIER_METADATA_DATABASE_PATH
+from backend.utils.logger import Logger
 
 
 

@@ -2,7 +2,7 @@ from sqlalchemy import Column, String, ForeignKey
 from sqlalchemy.orm import relationship, backref
 from sqlalchemy.ext.declarative import declarative_base
 
-from backend.data.enums.BucketTypes import BucketType
+from backend.data.enums.bucket_type import BucketType
 
 
 
